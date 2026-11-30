@@ -33,6 +33,15 @@ h3 {
 .links h2:not(:first-child) {
 	margin: 1.618rem 0 1rem;
 }
+.links p a {
+	color: var(--crimson);
+	font-weight: 400;
+	text-decoration: underline;
+	text-underline-offset: .18em;
+}
+.links p a:hover {
+	color: var(--magenta);
+}
 a.button {
 	border: 1px solid #fefefe;
 	color: #fefefe;
