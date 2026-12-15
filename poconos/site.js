@@ -21,7 +21,8 @@ const motion = document.querySelector('#motion')
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 function pause(paused) {
   document.body.classList.toggle('paused', paused)
-  motion.setAttribute('aria-label', paused ? 'Play animation' : 'Pause animation')
+  motion.setAttribute('aria-pressed', !paused)
+  motion.textContent = paused ? 'Motion off' : 'Motion on'
 }
 pause(reduced.matches)
 reduced.onchange = () => pause(reduced.matches)
@@ -78,5 +79,5 @@ sound.onclick = () => {
     audio = playLake()
   }
   sound.setAttribute('aria-pressed', Boolean(audio))
-  sound.lastChild.textContent = audio ? 'Sound on' : 'Sound off'
+  sound.querySelector('.wave + span').textContent = audio ? 'Sound on' : 'Sound off'
 }

@@ -53,9 +53,14 @@ p{font-size:clamp(17px,1.45vw,28px);line-height:1.37;letter-spacing:-.027em;max-
 .wave b:nth-child(3){height:20px;animation-delay:-.5s}
 [aria-pressed=true] b{animation:pulse .7s infinite alternate}
 @keyframes pulse{to{transform:scaleY(.25)}}
-#motion{height:40px;width:40px;border:1px solid #fffb;border-radius:50%;justify-content:center}
-#motion:before{content:"";width:4px;height:11px;border-inline:2px solid white}
-.paused #motion:before{width:0;height:0;border:6px solid transparent;border-left:9px solid white;margin-right:-9px}
+#motion{padding-right:1.6em;border-right:1px solid #fff6}
+.play{display:grid;place-items:center;width:40px;height:40px;border:1px solid #fffb;border-radius:50%}
+.play:before{content:"";border:6px solid transparent;border-left:9px solid white;margin-right:-9px}
+#sound[aria-pressed=true] .play:before{margin:0;width:4px;height:11px;border:0;border-inline:2px solid white}
+@media(max-width:500px){
+  .controls a{font-size:0;width:36px}
+  #motion{padding-right:1em}
+}
 .paused *{animation-play-state:paused!important}
 .paused .intro,.paused .art{animation:none}
 h2{font-size:6.7vw;line-height:1;margin:.25em 0 .55em}
