@@ -39,17 +39,17 @@ p{font-size:clamp(18px,1.55vw,32px);line-height:1.42;letter-spacing:-.025em}
 .coin>img,.reverse{width:100%;height:auto;display:block;backface-visibility:hidden}
 .coin>img{filter:drop-shadow(0 2vw 1.8vw #59002150)}
 .reverse{position:absolute;inset:0;transform:rotateY(180deg);background:url(assets/wreath.svg) center/contain no-repeat;display:grid;place-items:center}
-.reverse img{width:64%;aspect-ratio:1;object-fit:cover;background:linear-gradient(135deg,#fff9ec,#ffadc3);border-radius:50%;margin-bottom:4%;box-shadow:0 0 0 .24vw var(--cream)}
+.reverse img{width:69%;aspect-ratio:1;object-fit:cover;background:linear-gradient(135deg,#fff9ec,#ffadc3);border-radius:50%;margin-bottom:6%;box-shadow:0 0 0 .5vw var(--cream)}
 .portrait[aria-pressed=true] .coin{transform:rotateY(180deg)}
 .glint{position:absolute;top:7%;left:4%;width:8%;height:11%;color:var(--cream);animation:shine 4.8s both}
 .glint:nth-of-type(2){top:16%;left:0;width:4%;animation-delay:.3s}
 .glint:nth-of-type(3){top:25%;left:48%;width:6%;animation-delay:.8s}
 .glint:nth-of-type(4){top:59%;left:94%;width:10%;animation-delay:.6s}
-.portrait[aria-pressed=true] .glint{display:none}
-.seal{width:22%;height:auto;position:absolute;bottom:4%;right:3%;background:var(--lemon);color:var(--wine);border-radius:50%;box-shadow:0 4px 12px #6c002344;transition:rotate .7s,translate .7s}
+.portrait[aria-pressed=true] .glint:nth-of-type(3){display:none}
+.seal{width:22%;height:auto;position:absolute;bottom:4%;right:3%;background:var(--lemon);color:var(--wine);border-radius:50%;box-shadow:0 4px 12px #6c002344;transition:rotate .7s}
 .seal text{font:bold 12px Arial;letter-spacing:1.5px;fill:currentColor}
 .portrait:hover .seal{rotate:40deg}
-.portrait[aria-pressed=true] .seal{rotate:180deg;translate:20% 23%}
+.portrait[aria-pressed=true] .seal{rotate:180deg}
 @keyframes enter{from{opacity:0;translate:0 35px}}
 @keyframes shine{0%,50%,100%{scale:1}25%,75%{scale:.3;rotate:40deg}}
 .ribbon{background:var(--lemon);color:var(--wine);overflow:hidden;font:italic clamp(26px,2.3vw,50px) 'Times New Roman',serif;letter-spacing:-.045em;min-height:clamp(66px,9vh,120px)}
