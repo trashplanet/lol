@@ -120,8 +120,20 @@ section#hero a.button:hover {
 	border-color: #ffffff;
 	color: #fefefe;
 }
-site-hero#hero a.button {
+#hero .hero-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
 	margin-top: 1.85rem;
+}
+site-hero#hero a.astra {
+	background: var(--gold-bright);
+	border-color: var(--gold-bright);
+	color: var(--crimson-deep);
+	font-weight: 600;
+}
+site-hero#hero a.astra:hover { background: white; color: var(--crimson-deep); }
+site-hero#hero a.button {
 	transition: background .2s ease, border-color .2s ease, box-shadow .18s ease;
 }
 site-hero#hero a.button:hover {
@@ -136,6 +148,8 @@ site-hero#hero a.button:hover {
 
 @media (max-width: 640px) {
 	site-hero#hero { text-align: center; }
+	#hero .hero-actions { justify-content: center; }
+	#hero .hero-actions a { flex: 1 0 auto; padding: 1.1rem; }
 	site-hero#hero::after {
 		top: 50%;
 		bottom: auto;
