@@ -68,8 +68,7 @@ h2 em,.label{color:var(--berry)}
 .keepsakes>*{position:absolute;height:auto;filter:drop-shadow(0 .7vw .55vw #71002a24)}
 .phone{width:16%;top:8%;left:3.5%;rotate:-10deg}
 .sprig{width:17%;right:5%;bottom:11%;rotate:-9deg}
-.pointer{width:4%;top:21%;right:21%;rotate:12deg}
-.keepsakes .spark{color:var(--berry);width:2.2%;top:15%;left:21%}
+.keepsakes .spark{color:var(--berry);width:3.08%;top:15%;left:21%}
 .keepsakes .spark:last-child{top:auto;left:auto;bottom:31%;right:17%;color:#ff5685}
 @keyframes ink{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes drift{from{translate:0 16%}to{translate:0 -16%}}
@@ -78,7 +77,7 @@ h2 em,.label{color:var(--berry)}
   .spark{animation:twinkle 4s infinite ease-in-out}
   .spark:last-child{animation-delay:-2s}
   @supports(animation-timeline:view()){
-    .keepsakes img,.pointer{animation:drift linear both;animation-timeline:--bio}
+    .keepsakes img{animation:drift linear both;animation-timeline:--bio}
     .keepsakes .sprig{animation-direction:reverse}
     #about em svg{animation:ink linear both;animation-timeline:--bio;animation-range:entry 20% entry 50%}
   }
@@ -86,15 +85,13 @@ h2 em,.label{color:var(--berry)}
 @media(max-width:950px){
   .sprig{top:4%;right:4%;width:14%}
   .phone{top:3%;left:4%;width:15%}
-  .pointer{top:12%;right:22%}
   .keepsakes .spark:last-child{top:5%;right:17%}
 }
 @media(max-width:760px){
   #about{padding-top:23vw}
   .phone{width:22%;left:5%;top:2vw}
   .sprig{width:21%;right:5%;top:3vw}
-  .pointer{width:7%;right:28%;top:12vw}
-  .keepsakes .spark{top:9vw;left:29%;width:3.5%}
+  .keepsakes .spark{top:9vw;left:29%;width:4.9%}
 }
 #about .label{justify-content:center}
 #about p{max-width:32em;margin:1em auto}
