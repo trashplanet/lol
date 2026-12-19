@@ -23,7 +23,12 @@ nav a:hover,.actions a:last-child:hover,footer a:hover{color:var(--lemon)}
 .stage{padding:3vh 0 6vh}
 .intro{animation:enter .9s ease-out}
 .label,small{font:bold clamp(11px,.88vw,19px) 'Courier New',monospace;letter-spacing:.115em;text-transform:uppercase;gap:1em}
-.label:before{content:'✳';font:1.9em/1 Arial;color:#009b60}
+/* Draw the star independently of the device emoji font. */
+.label:before{
+  content:'';width:1.596em;height:1.596em;flex:none;background:currentColor;color:#009b60;
+  --star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath stroke='%23009b60' stroke-width='1.6' d='M10 0V20M0 10H20M3 3L17 17M3 17L17 3'/%3E%3C/svg%3E") center/contain no-repeat;
+  -webkit-mask:var(--star);mask:var(--star)
+}
 .intro .label:before{color:#96ff95}
 .intro .label{color:var(--lemon)}
 h1,h2{font:normal min(11.1vw,18svh)/.81 'Times New Roman',Times,serif;letter-spacing:-.062em}
@@ -90,18 +95,14 @@ h2 em,.label{color:var(--berry)}
 @media(max-width:760px){
   #about{padding-top:7vw}
   #about .label{height:21vw}
-  /* Keep the eight-point star out of the iOS emoji font. */
-  #about .label:before{
-    content:'';width:.84em;height:.84em;
-    background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath stroke='%23009b60' stroke-width='1.6' d='M10 0V20M0 10H20M3 3L17 17M3 17L17 3'/%3E%3C/svg%3E")
-  }
   #about p{text-wrap:pretty}
   .keepsakes{top:7vw;bottom:auto;height:21vw}
   .keepsakes img{animation:none}
   .phone{width:20%;left:6%;top:0}
   .sprig{width:21%;right:6%;top:0;bottom:auto}
-  .keepsakes .spark{top:4%;left:27%;width:3.8%;height:24%}
-  .keepsakes .spark:last-child{top:57%;right:26%;bottom:auto}
+}
+@media(max-width:760px),(max-height:500px) and (pointer:coarse){
+  .keepsakes .spark{display:none}
 }
 #about .label{justify-content:center}
 #about p{max-width:32em;margin:1em auto}
@@ -153,6 +154,8 @@ h2 em,.label{color:var(--berry)}
 }
 footer{margin:0;padding:4vw var(--edge);gap:2em}
 footer .logo{margin-right:auto}
+footer a:not(.logo){display:inline-flex;align-items:center;gap:.25em;white-space:nowrap}
+footer svg{width:.85em;height:.85em}
 @media(max-width:760px),(max-aspect-ratio:4/5){
   .hero{background:radial-gradient(ellipse at 50% 72%,#ff7498,#bf0043 40%,#9e0039)}
   header{height:76px}
