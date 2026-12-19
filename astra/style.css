@@ -63,17 +63,51 @@ h2 em,.label{color:var(--berry)}
 #about{text-align:center}
 #about .label{justify-content:center}
 #about p{max-width:32em;margin:1em auto}
-#expertise{display:grid;grid-template-columns:1fr 1.16fr;gap:4vw;background:#ffd6df}
-details,#writing a{border-top:1px solid #520b2950}
-details:last-child,#writing a:last-child{border-bottom:1px solid #520b2950}
-summary,#writing a{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1em;font-size:clamp(22px,2.1vw,50px);letter-spacing:-.04em;padding:1em 0}
-summary::-webkit-details-marker{display:none}
-summary:after{content:'+'}
-details[open] summary:after{content:'−'}
-details p{padding:0 1em 1.6em 0;font-size:clamp(17px,1.3vw,26px)}
-#writing a:hover,summary:hover{color:#cf004f}
-#writing a span{flex:1}
-#writing small{width:23%;color:var(--berry)}
+#expertise{background:radial-gradient(ellipse at center,#fff2ce,#ffccda 64%,#ffb4cc);text-align:center;padding-block:6vw 8vw}
+#expertise .label{justify-content:center}
+#expertise h2{margin:.18em 0 .68em}
+.skills{display:grid;grid-template-columns:1fr 1.42fr 1fr;grid-template-rows:repeat(3,auto);grid-auto-flow:column;gap:2.8vw 3vw;align-items:center;text-align:left}
+.skills h3{display:flex;align-items:center;gap:.45em;font-size:clamp(22px,1.95vw,42px);letter-spacing:-.045em;margin:0 0 .45em}
+.skills svg{color:var(--berry);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.skills p,.issues p{font-size:clamp(16px,1.22vw,25px);line-height:1.46}
+.oracle{grid-area:1/2/4/3;position:relative;container-type:inline-size;transition:transform .45s}
+.oracle img{filter:drop-shadow(0 1.4vw 1vw #82002d30)}
+.oracle:hover{transform:translateY(-4px)}
+.oracle img,.issues img{display:block;width:100%;height:auto}
+.oracle span:not(:empty){position:absolute;inset:21% 29% 45% 30%;border-radius:14%;display:grid;place-items:center;padding:2%;background:radial-gradient(#7c1430,#340014);color:var(--lemon);font:bold 4.2cqw/1.18 monospace;text-transform:uppercase;text-shadow:0 0 .6em #ff8846;animation:boot .28s ease-out}
+@keyframes boot{from{clip-path:inset(49% 0)}to{clip-path:inset(0)}}
+.oracle small{display:inline-block;background:var(--wine);color:var(--lemon);padding:1em 1.5em;border-radius:3em;margin-top:1.5em}
+#writing{padding-block:7vw}
+#writing .label{justify-content:flex-start}
+#writing h2{margin:.2em 0 .8em}
+.issues{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw;padding-inline:1vw}
+.issues a{position:relative;background:#e90060;color:var(--cream);box-shadow:0 1px 0 #640525,0 5px 0 -1px #ffede6,0 6px 0 -1px #9a4962,0 20px 30px -9px #49072355;rotate:-4deg;transition:transform .35s,rotate .35s;container-type:inline-size}
+.issues a:nth-child(2){background:#ffe839;color:var(--wine);rotate:2deg;top:-1vw}
+.issues a:last-child{background:#ffa3cd;color:var(--wine);rotate:-2deg}
+.issues a:is(:hover,:focus-visible){rotate:0deg;transform:translateY(-10px) scale(1.04);z-index:1}
+.issues a:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0002,transparent 1%,#fff3 2%,#0001 3%,transparent 4%),linear-gradient(110deg,transparent 25%,#fff2 40%,transparent 55%) 100% 0/220% 100%;transition:background-position .65s}
+.issues a:hover:after{background-position:0 0,0 0}
+.issues small{display:flex;align-items:center;justify-content:space-between;margin:0 6%;padding:4% 0 2%;border-bottom:1px solid}
+.issues svg{width:1.6em;height:1.6em}
+.issues h3{font:bold italic 18cqw/1 'Times New Roman',serif;letter-spacing:-.08em;text-align:center;margin:.12em 0 .18em}
+.issues p{padding:5% 6%;font-weight:500;line-height:1.24;text-wrap:pretty}
+#writing .button{background:var(--wine);color:var(--cream);margin:6vw auto 0;padding:1.1em 1.8em}
+#writing .button:hover{background:var(--berry)}
+@media(max-width:1000px){
+  .skills{grid-template-columns:1fr 1fr;grid-auto-flow:row;align-items:start;gap:32px}
+  .oracle{grid-area:1/1/2/3;width:min(350px,80%);justify-self:center}
+  .issues p{font-size:15px}
+}
+@media(max-width:760px){
+  #expertise,#writing{padding-block:65px}
+  #expertise h2,#writing h2{font-size:14vw}
+  .skills{grid-template-columns:1fr;gap:28px}
+  .oracle{grid-column:1}
+  .skills p{margin-left:2.15em}
+  .issues{grid-template-columns:min(78vw,375px);justify-content:center;gap:52px}
+  .issues p{font-size:17px}
+  #writing .button{margin-top:55px}
+}
 footer{margin:0;padding:4vw var(--edge);gap:2em}
 footer .logo{margin-right:auto}
 @media(max-width:760px),(max-aspect-ratio:4/5){
@@ -99,9 +133,6 @@ footer .logo{margin-right:auto}
   .ribbon span:before{margin:0 20px}
   section{padding-block:65px}
   h2{font-size:11vw}
-  #expertise{grid-template-columns:1fr}
-  #writing a{display:grid;grid-template-columns:1fr auto;gap:12px}
-  #writing small{width:auto;grid-column:1/-1}
   footer{font-size:13px;gap:.9em;padding-block:25px}
   footer .logo{font-size:23px}
 }

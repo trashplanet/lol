@@ -31,3 +31,20 @@ portrait.onclick = () => {
 }
 const ribbon = document.querySelector('.ribbon')
 ribbon.append(ribbon.firstElementChild.cloneNode(true))
+
+const oracle = document.querySelector('.oracle')
+const screenText = oracle.querySelector('span')
+const fortunes = [
+  'Your next lead comes from page two.',
+  'Beware the rogue plugin.',
+  'You will find the missing UTM.',
+  'The meeting becomes an email.',
+  'Your regex works first try.',
+  'An old blog post hits #1.'
+]
+let fortune = 0
+oracle.onclick = () => {
+  screenText.textContent = fortunes[fortune] || ''
+  fortune = (fortune + 1) % (fortunes.length + 1)
+  oracle.querySelector('small').textContent = fortune === 0 ? 'Reset screen ✦' : screenText.textContent ? 'Another fortune ✦' : 'Get a fortune ✦'
+}
