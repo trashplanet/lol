@@ -37,7 +37,7 @@ const screenText = oracle.querySelector('span')
 const fortunes = [
   'Your next lead comes from page two.',
   'Beware the rogue plugin.',
-  'You will find the missing UTM.',
+  'The client has no edits.',
   'The meeting becomes an email.',
   'Your regex works first try.',
   'An old blog post hits #1.'

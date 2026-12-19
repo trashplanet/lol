@@ -23,7 +23,8 @@ nav a:hover,.actions a:last-child:hover,footer a:hover{color:var(--lemon)}
 .stage{padding:3vh 0 6vh}
 .intro{animation:enter .9s ease-out}
 .label,small{font:bold clamp(11px,.88vw,19px) 'Courier New',monospace;letter-spacing:.115em;text-transform:uppercase;gap:1em}
-.label:before{content:'✳';font:1.9em/1 Arial}
+.label:before{content:'';width:1.65em;aspect-ratio:1;flex:none;background:#009b60;clip-path:polygon(42% 0,58% 0,58% 31%,80% 9%,91% 20%,69% 42%,100% 42%,100% 58%,69% 58%,91% 80%,80% 91%,58% 69%,58% 100%,42% 100%,42% 69%,20% 91%,9% 80%,31% 58%,0 58%,0 42%,31% 42%,9% 20%,20% 9%,42% 31%)}
+.intro .label:before{background:#96ff95}
 .intro .label{color:var(--lemon)}
 h1,h2{font:normal min(11.1vw,18svh)/.81 'Times New Roman',Times,serif;letter-spacing:-.062em}
 h1{margin:.16em 0 .24em -.045em}
@@ -74,7 +75,8 @@ h2 em,.label{color:var(--berry)}
 .oracle img{filter:drop-shadow(0 1.4vw 1vw #82002d30)}
 .oracle:hover{transform:translateY(-4px)}
 .oracle img,.issues img{display:block;width:100%;height:auto}
-.oracle span:not(:empty){position:absolute;inset:21% 29% 45% 30%;border-radius:14%;display:grid;place-items:center;padding:2%;background:radial-gradient(#7c1430,#340014);color:var(--lemon);font:bold 4.2cqw/1.18 monospace;text-transform:uppercase;text-shadow:0 0 .6em #ff8846;animation:boot .28s ease-out}
+/* Size the glass from the square image width, excluding the button caption. */
+.oracle span:not(:empty){position:absolute;left:30.5%;top:21cqw;width:40%;height:33.5cqw;text-wrap:balance;display:grid;place-items:center;padding:2%;background:radial-gradient(ellipse closest-side at 52% 52%,#78142f,#590820 83%,transparent);color:var(--lemon);font:bold 4.2cqw/1.18 monospace;text-transform:uppercase;text-shadow:0 0 .6em #ff8846;animation:boot .28s ease-out}
 @keyframes boot{from{clip-path:inset(49% 0)}to{clip-path:inset(0)}}
 .oracle small{display:inline-block;background:var(--wine);color:var(--lemon);padding:1em 1.5em;border-radius:3em;margin-top:1.5em}
 #writing{padding-block:7vw}
@@ -95,7 +97,7 @@ h2 em,.label{color:var(--berry)}
 #writing .button:hover{background:var(--berry)}
 @media(max-width:1000px){
   .skills{grid-template-columns:1fr 1fr;grid-auto-flow:row;align-items:start;gap:32px}
-  .oracle{grid-area:1/1/2/3;width:min(350px,80%);justify-self:center}
+  .oracle{grid-area:1/1/2/3;width:min(350px,96%);justify-self:center}
   .issues p{font-size:15px}
 }
 @media(max-width:760px){
