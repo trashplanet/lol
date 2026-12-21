@@ -22,6 +22,7 @@ All crawlers are permitted to access the public site. This includes, but is not 
 
 ## Weekly AI Marketing & Web Updates
 
+- [December 21, 2026](https://www.laura.lol/blog/weekly-ai-marketing-web-update-december-21-2026/): GPT-6.3 Astra for design, animation, and creative coding, plus Skydive desktop control, Claude Design’s move, and Gemini updates for Workspace.
 - [December 14, 2026](https://www.laura.lol/blog/weekly-ai-marketing-web-update-december-14-2026/): Search Console API expansion, WordPress 7.2, conversational ChatGPT ads, Google Ads feature reporting, the December spam update, and Gemini team agents.
 - [December 7, 2026](https://www.laura.lol/blog/weekly-ai-marketing-web-update-december-7-2026/): AI clicks and cross-property reporting in Search Console, Google Ads Featured Actions, Gemini deck editing, and shared-drive uploads in Forms.
 - [November 30, 2026](https://www.laura.lol/blog/weekly-ai-marketing-web-update-november-30-2026/): Google’s back-to-back core updates, installable Claude artifacts, Microsoft Ads messaging controls, Claude Code on enterprise clouds, and WordPress 7.2 RC3.
