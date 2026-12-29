@@ -135,16 +135,18 @@
 		<p>Anthropic also reports that Sonnet 5.6 corrected 34% more design bugs than Sonnet 5.5 in its testing.</p>
 		<p>A potentially valuable workflow for custom WordPress development would involve giving Claude Code the approved design, access to the implementation, and browser-testing capabilities, then requiring it to inspect and refine the rendered website.</p>
 		<h3>Proposed AI-assisted custom website workflow</h3>
-		<p><strong>Creative exploration</strong></p>
-		<p>Claude Design, brand guidelines, visual references, interactive concepts</p>
-		<p><strong>Production implementation</strong></p>
-		<p>Claude Code, custom WordPress themes, ACF, Gutenberg, reusable components</p>
-		<p><strong>Visual inspection</strong></p>
-		<p>Browser screenshots, design comparisons, responsive behavior, interaction testing</p>
-		<p><strong>Iterative correction</strong></p>
-		<p>Layout refinements, animation adjustments, accessibility and performance testing</p>
-		<p><strong>Specialist approval</strong></p>
-		<p>Creative judgment, maintainability, editorial usability, production readiness</p>
+		<table>
+			<thead>
+				<tr><th scope="col">Stage</th><th scope="col">Tools and review criteria</th></tr>
+			</thead>
+			<tbody>
+				<tr><th scope="row">Creative exploration</th><td>Claude Design, brand guidelines, visual references, interactive concepts</td></tr>
+				<tr><th scope="row">Production implementation</th><td>Claude Code, custom WordPress themes, ACF, Gutenberg, reusable components</td></tr>
+				<tr><th scope="row">Visual inspection</th><td>Browser screenshots, design comparisons, responsive behavior, interaction testing</td></tr>
+				<tr><th scope="row">Iterative correction</th><td>Layout refinements, animation adjustments, accessibility and performance testing</td></tr>
+				<tr><th scope="row">Specialist approval</th><td>Creative judgment, maintainability, editorial usability, production readiness</td></tr>
+			</tbody>
+		</table>
 		<p>Proposed workflow using existing development tools and the new model&#x27;s capabilities.</p>
 		<p>The goal is not simply faster initial development. It&#x27;s reducing the number of revision cycles required to produce a polished website.</p>
 		<h3>Sonnet 5.6 also deserves attention</h3>
@@ -152,14 +154,17 @@
 		<p>Anthropic&#x27;s reported benchmarks demonstrate significant improvements across both models.</p>
 		<h3>Agentic coding performance: FrontierCode 2.0</h3>
 		<p>Anthropic-reported results at Medium effort</p>
-		<p>Opus 5.6</p>
-		<p>56%</p>
-		<p>Opus 5.5</p>
-		<p>31%</p>
-		<p>Sonnet 5.6</p>
-		<p>47%</p>
-		<p>Sonnet 5.5</p>
-		<p>15%</p>
+		<table>
+			<thead>
+				<tr><th scope="col">Model</th><th scope="col">FrontierCode 2.0 score</th></tr>
+			</thead>
+			<tbody>
+				<tr><th scope="row">Opus 5.6</th><td>56%</td></tr>
+				<tr><th scope="row">Opus 5.5</th><td>31%</td></tr>
+				<tr><th scope="row">Sonnet 5.6</th><td>47%</td></tr>
+				<tr><th scope="row">Sonnet 5.5</th><td>15%</td></tr>
+			</tbody>
+		</table>
 		<p>Vendor-reported benchmark results, not measured WordPress production performance.</p>
 		<p>Notably, Sonnet 5.6 outperformed the previous Opus model on this particular benchmark while costing half as much per token through the API.</p>
 		<table>
@@ -255,12 +260,16 @@
 		<p>Adobe is addressing the next stage of that process.</p>
 		<p>What happens when an AI doesn&#x27;t merely recommend a product or service, but attempts to research it, compare options, navigate the website, and potentially initiate a transaction on behalf of a customer?</p>
 		<h3>Three layers of website optimization</h3>
-		<p><strong>Traditional SEO</strong></p>
-		<p>Can a search engine discover, understand, and rank the website?</p>
-		<p><strong>Answer engine optimization</strong></p>
-		<p>Can an AI system understand the business and recommend it accurately?</p>
-		<p><strong>Agent experience optimization</strong></p>
-		<p>Can an AI agent navigate the website, retrieve information, and successfully complete a task?</p>
+		<table>
+			<thead>
+				<tr><th scope="col">Optimization layer</th><th scope="col">Question it answers</th></tr>
+			</thead>
+			<tbody>
+				<tr><th scope="row">Traditional SEO</th><td>Can a search engine discover, understand, and rank the website?</td></tr>
+				<tr><th scope="row">Answer engine optimization</th><td>Can an AI system understand the business and recommend it accurately?</td></tr>
+				<tr><th scope="row">Agent experience optimization</th><td>Can an AI agent navigate the website, retrieve information, and successfully complete a task?</td></tr>
+			</tbody>
+		</table>
 		<p>The third layer has implications for web development, accessibility, information architecture, ecommerce, and conversion optimization.</p>
 		<p>A visually attractive website may still be difficult for an agent to use if critical information is hidden inside complicated JavaScript interactions, navigation is ambiguous, or forms lack meaningful labels.</p>
 		<p>Interestingly, many of the practices that make websites easier for humans and assistive technologies to use may also make them easier for AI agents to navigate.</p>
@@ -278,18 +287,26 @@
 		<p>Reported in December 24 industry coverage | Observational ecommerce data</p>
 		<p>Adobe&#x27;s Cyber Monday analysis indicates that traffic from LLM-powered tools increased 91% year over year.</p>
 		<p>More interestingly, the analysis reports that these visitors converted at a 72% higher rate than non-AI traffic.</p>
-		<p>AI-referred traffic growth</p>
-		<p><strong>+91%</strong></p>
-		<p>Year over year</p>
-		<p>Relative conversion rate</p>
-		<p><strong>+72%</strong></p>
-		<p>Compared with non-AI traffic</p>
+		<table>
+			<thead>
+				<tr><th scope="col">Metric</th><th scope="col">Change</th><th scope="col">Comparison</th></tr>
+			</thead>
+			<tbody>
+				<tr><th scope="row">AI-referred traffic growth</th><td>+91%</td><td>Year over year</td></tr>
+				<tr><th scope="row">Relative conversion rate</th><td>+72%</td><td>Compared with non-AI traffic</td></tr>
+			</tbody>
+		</table>
 		<h4>Relative conversion-rate comparison</h4>
 		<p>Indexed to non-AI traffic = 100</p>
-		<p>Non-AI traffic</p>
-		<p>100</p>
-		<p>AI traffic</p>
-		<p>172</p>
+		<table>
+			<thead>
+				<tr><th scope="col">Traffic source</th><th scope="col">Conversion-rate index</th></tr>
+			</thead>
+			<tbody>
+				<tr><th scope="row">Non-AI traffic</th><td>100</td></tr>
+				<tr><th scope="row">AI traffic</th><td>172</td></tr>
+			</tbody>
+		</table>
 		<p>Relative conversion rates, not absolute percentages. Cyber Monday ecommerce observations should not be generalized to every industry.</p>
 		<h3>Why it matters</h3>
 		<p>This supports an increasingly plausible hypothesis about AI-referred traffic: customers may arrive at websites further along in their purchasing decisions.</p>
@@ -429,18 +446,18 @@
 		<p>A human visitor may respond to compelling visual design, emotional messaging, persuasive storytelling, and a distinctive brand experience.</p>
 		<p>An AI agent may depend more heavily on accessible information, explicit product attributes, clear navigation, structured data, and the ability to complete a task without encountering unnecessary obstacles.</p>
 		<p>A successful website will increasingly need to accommodate both.</p>
-		<p><strong>Human experience</strong></p>
-		<p>Visual design</p>
-		<p>Emotional resonance</p>
-		<p>Brand differentiation</p>
-		<p>Persuasive storytelling</p>
-		<p>Intuitive interactions</p>
-		<p><strong>Agent experience</strong></p>
-		<p>Accessible information</p>
-		<p>Explicit specifications</p>
-		<p>Structured content</p>
-		<p>Predictable navigation</p>
-		<p>Task completion</p>
+		<table>
+			<thead>
+				<tr><th scope="col">Human experience</th><th scope="col">Agent experience</th></tr>
+			</thead>
+			<tbody>
+				<tr><th scope="row">Visual design</th><td>Accessible information</td></tr>
+				<tr><th scope="row">Emotional resonance</th><td>Explicit specifications</td></tr>
+				<tr><th scope="row">Brand differentiation</th><td>Structured content</td></tr>
+				<tr><th scope="row">Persuasive storytelling</th><td>Predictable navigation</td></tr>
+				<tr><th scope="row">Intuitive interactions</th><td>Task completion</td></tr>
+			</tbody>
+		</table>
 		<p><strong>Shared foundation</strong></p>
 		<p>Accuracy · Accessibility · Performance · Trust · Clear conversion paths</p>
 		<p>This creates an interesting strategic connection with the creative-production capabilities we covered last week.</p>
